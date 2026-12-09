@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="10"
+                android:startY="6"
+                android:endX="98"
+                android:endY="102"
+                android:type="linear">
+                <item android:offset="0" android:color="#38BDF8" />
+                <item android:offset="0.52" android:color="#007AFF" />
+                <item android:offset="1" android:color="#4338CA" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft Liquid Glass specular sheen at top -->
+    <path
+        android:pathData="M-10,-6 C25,38 83,38 118,-6 L118,46 C80,68 28,68 -10,46 Z"
+        android:fillColor="#26FFFFFF" />
+</vector>
